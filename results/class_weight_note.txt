@@ -1,0 +1,5 @@
+class N(0) weight=0.2434
+class S(1) weight=7.9302
+class V(2) weight=3.0477
+class F(3) weight=27.4717
+class Q(4) weight=2.4921

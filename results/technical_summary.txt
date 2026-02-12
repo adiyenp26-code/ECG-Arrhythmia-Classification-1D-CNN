@@ -1,0 +1,18 @@
+ECG Arrhythmia Classification — AAMI 5-Class
+Model: 1D CNN (Beat-centered windows)
+Validation samples: 22047
+
+Class weights used (to mitigate imbalance):
+class N(0) weight=0.2434
+class S(1) weight=7.9302
+class V(2) weight=3.0477
+class F(3) weight=27.4717
+class Q(4) weight=2.4921
+
+Saved outputs:
+- results\ecg_aami_cnn.keras
+- accuracy.png, loss.png
+- confusion_matrix.png
+- roc_curve.png
+- classification_report.txt
+- clinical_metrics.csv
